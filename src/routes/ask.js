@@ -2,6 +2,7 @@ const express = require('express');
 const router = express.Router();
 const { askOpenAI } = require('../services/openaiService');
 
+// Estudar sobre Promises e Async / await 
 router.get('/', async (req, res) => {
   try {
     const result = await askOpenAI();
